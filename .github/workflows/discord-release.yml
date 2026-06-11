@@ -23,12 +23,12 @@ jobs:
 
           # Build JSON payload using jq to safely handle markdown/newlines
           PAYLOAD=$(jq -n \
-            --arg title "🚀 ปล่อยอัพเดทเวอร์ชันใหม่: $RELEASE_NAME" \
+            --arg title "🚀 New Update / อัพเดทใหม่: $RELEASE_NAME" \
             --arg url "$RELEASE_URL" \
             --arg desc "$RELEASE_BODY" \
             --arg tag "$RELEASE_TAG" \
             '{
-              "username": "Live Infinite อัพเดท",
+              "username": "Live Infinite Update",
               "embeds": [{
                 "title": $title,
                 "url": $url,
